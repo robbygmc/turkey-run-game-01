@@ -19,7 +19,7 @@ const shotMatch = /shot=(title|play|kitchen|end)/.exec(window.location.hash);
 if (shotMatch) {
   shotMode = shotMatch[1];
   if (shotMode === 'title') {
-    world.poseForShot('play');
+    world.poseForShot('title');
     screen = 'title';
   } else if (shotMode === 'end') {
     world.poseForShot('end');
@@ -63,7 +63,7 @@ function frame(now) {
   if (controls.mute) sound.toggleMute();
 
   if (screen === 'title') {
-    if (controls.confirm || controls.jump || buttonHit(controls, 640, 548, 300, 68)) startRun();
+    if (controls.confirm || controls.jump || buttonHit(controls, 830, 548, 300, 68)) startRun();
   } else if (screen === 'play') {
     if (controls.pause) screen = 'paused';
     else {
@@ -75,7 +75,7 @@ function frame(now) {
   } else if (screen === 'paused') {
     if (controls.pause || controls.confirm) screen = 'play';
   } else if (screen === 'end') {
-    if (controls.confirm || buttonHit(controls, 640, 546, 300, 68)) startRun();
+    if (controls.confirm || buttonHit(controls, 990, 535, 300, 68)) startRun();
   }
 
   renderer.draw(world, screen, now / 1000);

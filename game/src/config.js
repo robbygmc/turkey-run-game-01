@@ -43,6 +43,8 @@ export const OBSTACLES = {
   puddle: { width: 150, height: 16, action: 'jump' },
   branch: { width: 130, height: 54, action: 'duck' },
   knife: { width: 92, height: 26, action: 'duck' },
+  pumpkin: { width: 104, height: 84, action: 'jump' },
+  scarecrow: { width: 120, height: 44, action: 'duck' },
   oven: { width: 120, height: 118, action: 'jump' },
   pots: { width: 92, height: 92, action: 'jump' },
   pin: { width: 110, height: 40, action: 'jump' },
@@ -50,8 +52,12 @@ export const OBSTACLES = {
 
 export const STAGE_OBSTACLES = [
   ['fence', 'hay', 'puddle', 'branch', 'knife'],
-  ['fence', 'hay', 'puddle', 'branch', 'knife', 'pin'],
+  ['pumpkin', 'scarecrow', 'fence', 'hay', 'puddle', 'branch', 'knife', 'pin'],
   ['oven', 'pots', 'knife', 'pin', 'oven'],
 ];
 
 export const SCORE = { corn: 25, goldenCorn: 150, nearMiss: 10, meter: 1 };
+
+// Near-miss combo: every clean close shave raises the multiplier by one
+// (capped); taking a hit resets it to zero.
+export const COMBO = { maxMultiplier: 5 };

@@ -18,8 +18,13 @@ file server). No network, no build step.
 - **P** — pause · **M** — mute · **ENTER / R** — start and restart
 
 Eat corn to pull away from the farmer, grab golden corn to mend a heart, and
-thread close shaves for bonus points. Three stages, rising speed, telegraphed
-farmer surges — and a run report when you are caught or escape.
+thread close shaves for bonus points. Every clean close shave builds a combo
+multiplier (up to x5, shown in the HUD); taking a hit resets it. Three
+stages — the farmyard, the barn and pumpkin fields (giant jack-o'-lanterns to
+jump, scarecrows to duck under), and the kitchen gauntlet of hot ovens,
+steaming pots and flying carving knives — with rising speed, telegraphed
+farmer surges, feather and dust particles, and a run report with your best
+combo when you are caught or escape.
 
 ## Layout
 
